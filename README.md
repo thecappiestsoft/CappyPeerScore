@@ -1,6 +1,6 @@
-# KapiPeerScore – ocena wkładu w pracę grupy
+# CappyPeerScore – ocena wkładu w pracę grupy
 
-**Aplikacja: https://app.cappysoft.pl/KapiPeerScore/**
+**Aplikacja: https://app.cappysoft.pl/CappyPeerScore/**
 
 Narzędzie dla nauczyciela. Po projekcie każda osoba rozdziela pulę punktów między członków swojej grupy, także dla siebie. Program liczy wkład każdej osoby i podpowiada ocenę indywidualną.
 
@@ -8,7 +8,7 @@ Otwórz `index.html` w przeglądarce. Nie trzeba niczego instalować ani zakład
 
 ## Co jest w środku
 
-- **Grupy:** z KapiGroupMaker, z pliku CSV, losowo albo ręcznie.
+- **Grupy:** z CappyGroupMaker, z pliku CSV, losowo albo ręcznie.
 - **Stanowisko dla uczniów:** uczniowie podchodzą po kolei, wybierają siebie albo wpisują kod, rozdzielają punkty i odpowiadają na pytania. Po zapisie ekran się czyści. Wyjście można zabezpieczyć PIN-em.
 - **Ankiety na kartkach:** z kodem zamiast imienia, po dwie na stronie A4, z szybkim wpisywaniem.
 - **Wyniki:** współczynnik wkładu, ocena do ręcznej poprawki, tabela „kto komu ile dał”, sygnały (wysoka lub niska samoocena, rozbieżne opinie, wszystko po równo), CSV.
