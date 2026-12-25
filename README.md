@@ -1,5 +1,7 @@
 # CappyPeerScore – ocena wkładu w pracę grupy
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyPeerScore na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappypeerscore/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyPeerScore/**
 
 Narzędzie dla nauczyciela. Po projekcie każda osoba rozdziela pulę punktów między członków swojej grupy, także dla siebie. Program liczy wkład każdej osoby i podpowiada ocenę indywidualną.
